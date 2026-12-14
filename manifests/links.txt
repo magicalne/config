@@ -13,7 +13,10 @@ common|dotfiles/.config/alacritty/catppuccin-frappe.toml|.config/alacritty/catpp
 common|dotfiles/.config/alacritty/catppuccin-macchiato.toml|.config/alacritty/catppuccin-macchiato.toml
 common|dotfiles/.config/alacritty/catppuccin-mocha.toml|.config/alacritty/catppuccin-mocha.toml
 common|dotfiles/.config/ghostty/config|.config/ghostty/config
+common|dotfiles/.config/ghostty/themes/blade-runner|.config/ghostty/themes/blade-runner
 common|dotfiles/.config/ghostty/shaders/README.md|.config/ghostty/shaders/README.md
+common|dotfiles/.config/ghostty/shaders/blade-runner-bloom-h.glsl|.config/ghostty/shaders/blade-runner-bloom-h.glsl
+common|dotfiles/.config/ghostty/shaders/blade-runner-bloom-v.glsl|.config/ghostty/shaders/blade-runner-bloom-v.glsl
 common|dotfiles/.config/ghostty/shaders/cursor_sweep.glsl|.config/ghostty/shaders/cursor_sweep.glsl
 common|dotfiles/.config/ghostty/shaders/cursor_tail.glsl|.config/ghostty/shaders/cursor_tail.glsl
 common|dotfiles/.config/ghostty/shaders/cursor_warp.glsl|.config/ghostty/shaders/cursor_warp.glsl

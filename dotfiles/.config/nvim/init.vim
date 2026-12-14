@@ -72,6 +72,7 @@ Plug 'f-person/git-blame.nvim'
 
 " Theme
 Plug 'catppuccin/nvim', { 'as': 'catppuccin' }
+Plug 'alibi85/blade-runner.nvim'
 
 if filereadable(expand('~/.config/nvim/local.plugins.vim'))
   source ~/.config/nvim/local.plugins.vim
@@ -109,14 +110,22 @@ hi Normal ctermbg=NONE
 lua << END
 
 -- Theme
-require("catppuccin").setup({
-    transparent_background = true, -- disables setting the background color.
-})
-
+-- require("catppuccin").setup({
+--     transparent_background = true, -- disables setting the background color.
+-- })
+--
 -- vim.cmd.colorscheme "catppuccin-latte"
-vim.cmd.colorscheme "catppuccin-frappe"
---vim.cmd.colorscheme "catppuccin-macchiato"
+-- vim.cmd.colorscheme "catppuccin-frappe"
+-- vim.cmd.colorscheme "catppuccin-macchiato"
 -- vim.cmd.colorscheme "catppuccin-mocha"
+
+require("blade-runner").setup({
+    rainbow_brackets = true, -- Tree-sitter bracket colors
+    sql_strings = true,      -- bold SQL keywords inside strings
+    transparent = false,     -- keep false for Ghostty bloom shader (#141A28 check)
+    terminal_colors = true,  -- set vim.g.terminal_color_0..15
+})
+vim.cmd.colorscheme("blade-runner")
 
 
 -- Setup auto-pair
